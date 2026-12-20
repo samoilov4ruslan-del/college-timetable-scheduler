@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samoilov4ruslan-del.github.io/college-timetable-scheduler/sitemap.xml
