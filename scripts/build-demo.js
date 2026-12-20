@@ -20,7 +20,7 @@ edit("index.html", html => html.replaceAll("../styles/", "styles/").replaceAll("
 fs.copyFileSync(path.join(root, "scripts/demo-store.js"), path.join(docs, "scripts/demo-store.js"));
 fs.writeFileSync(path.join(docs, ".nojekyll"), "");
 const site = "https://samoilov4ruslan-del.github.io/college-timetable-scheduler/";
-edit("index.html", html => html.replace("</head>", '<link rel="canonical" href="' + site + '">\n</head>'));
+edit("index.html", html => html.replace("</head>", '<link rel="canonical" href="' + site + '">\n<meta name="google-site-verification" content="m2kUjXlWWmYZJZkAYrdsKGkc_8K3eL2nX9mN7Wj5swI">\n</head>'));
 fs.writeFileSync(path.join(docs, "robots.txt"), "User-agent: *\nAllow: /\nSitemap: " + site + "sitemap.xml\n");
 fs.writeFileSync(path.join(docs, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>' + site + '</loc></url></urlset>\n');
 
